@@ -41,3 +41,10 @@ src/students.txt
 src/companies.txt
 students.txt
 companies.txt
+
+# Local database credentials (never commit real passwords)
+db.properties
+
+# Build output directories
+out/
+bin/
